@@ -48,7 +48,7 @@ export default function Index() {
     setIsModalVisible(false);
   };
 
-  const onSaveImageAsync = () => {};
+  const onSaveImageAsync = () => { };
 
   return (
     <View style={styles.container}>

@@ -11,7 +11,6 @@ export default function EmojiPicker({ isVisible, children, onClose }: Props) {
   return (
     <View>
       <Modal animationType="slide" transparent={true} visible={isVisible}>
-        {" "}
         <View style={styles.modalContent}>
           <View style={styles.titleContainer}>
             <Text style={styles.title}>Choose a sticker</Text>
